@@ -19,7 +19,7 @@ const JUMP_VELOCITY = 4.5
 
 var my_seat : Object
 var my_exit: Object
-var my_succulent_meal
+var my_meal
 var my_order
 var right_food : bool = true
 var order_distance = 1
@@ -71,20 +71,15 @@ func _process(_delta: float) -> void:
 		texture_progress_bar.value = (timer.time_left / timer.wait_time) * 100.0
 
 func _physics_process(delta: float) -> void:
-	# Add the gravity.
 	match current_state:
 		State.SEAT:
 			state_seat(delta)
-
 		State.ORDER:
 			state_order(delta)
-		
-		State.PAY:
-			state_pay(delta)
-			
 		State.EAT:
 			state_eat(delta)
-			
+		State.PAY:
+			state_pay(delta)
 		State.LEAVE:
 			state_leave(delta)
 		
@@ -157,8 +152,8 @@ func exit_state(state: State) -> void:
 		State.EAT:
 			eating_sfx.play()
 			tray.queue_free()
-			if my_succulent_meal != null:
-				my_succulent_meal.queue_free()
+			if my_meal != null:
+				my_meal.queue_free()
 
 		State.PAY:
 			pass
@@ -239,19 +234,19 @@ func _on_area_3d_body_entered(body: Node3D) -> void:
 			body.queue_free()
 			return
 		satisfaction_time = wait_time / 2
-		my_succulent_meal = body as RigidBody3D
-		my_succulent_meal.scale = Vector3.ONE * 0.5
-		my_succulent_meal.global_position = my_seat.get_child(0).global_position + Vector3.UP * 2.5
-		my_succulent_meal.linear_velocity = Vector3.ZERO
-		my_succulent_meal.global_rotation = Vector3.ZERO
-		my_succulent_meal.lock_rotation = true
+		my_meal = body as RigidBody3D
+		my_meal.scale = Vector3.ONE * 0.5
+		my_meal.global_position = my_seat.get_child(0).global_position + Vector3.UP * 2.5
+		my_meal.linear_velocity = Vector3.ZERO
+		my_meal.global_rotation = Vector3.ZERO
+		my_meal.lock_rotation = true
 		
-		if my_succulent_meal.is_in_group("Ingredient"):
-			my_succulent_meal.remove_from_group("Ingredient")
-		elif my_succulent_meal.is_in_group("Item"):
-			my_succulent_meal.remove_from_group("Item")
+		if my_meal.is_in_group("Ingredient"):
+			my_meal.remove_from_group("Ingredient")
+		elif my_meal.is_in_group("Item"):
+			my_meal.remove_from_group("Item")
 		
-		if my_succulent_meal.id == my_order.id:
+		if my_meal.id == my_order.id:
 			right_food = true
 		else:
 			right_food = false

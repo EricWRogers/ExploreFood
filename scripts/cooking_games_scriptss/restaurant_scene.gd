@@ -25,7 +25,7 @@ var customer_pool = [ALIEN_CUSTOMER, LITTLE_ALIEN_CUSTOMER,
 						SITTING_DOG_CUSTOMER, STANDING_DOG_CUSTOMER,
 						OLD_MAN_CUSTOMER]
 #this controls when customers spawn and where their seats
-#the nitty gritty stuff is in BASE_CUSTOMER.gd
+#the nitty gritty stuff is in base_customer.gd
 #Summary:
 #connects signal to customer spawner
 #puts all valid seats into a list
