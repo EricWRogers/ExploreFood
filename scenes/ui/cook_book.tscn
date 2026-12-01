@@ -278,7 +278,6 @@ _data = {
 layer = 4
 script = ExtResource("1_egu8v")
 ingredients = Array[String](["res://scenes/BaseIngredientFoods/dough_baby_nd.tscn", "res://scenes/BaseIngredientFoods/mystery_meat.tscn", "res://scenes/BaseIngredientFoods/mold_shroom.tscn", "res://scenes/BaseIngredientFoods/waffle_pad.tscn", "res://scripts/resources/RecipesNew/BeefWellington.tres", "res://scripts/resources/RecipesNew/GrilledCheese.tres"])
-npcs = Array[String](["res://scripts/resources/NPCs/BreadDog.tres", "res://scripts/resources/NPCs/BreadGirl.tres"])
 
 [node name="ColorRect" type="ColorRect" parent="." unique_id=1604830917]
 material = SubResource("ShaderMaterial_lg1c5")
@@ -589,7 +588,6 @@ theme_override_colors/font_outline_color = Color(0.15299998, 0.37574998, 0.45, 1
 theme_override_fonts/font = ExtResource("4_rfbjl")
 theme_override_font_sizes/font_size = 45
 text = "Ingredient"
-horizontal_alignment = 1
 autowrap_mode = 2
 
 [node name="Name" type="Label" parent="MarginContainer/HBoxContainer/TextureRect/IngInformationPanel/VBoxContainer" unique_id=1917745939]
@@ -760,7 +758,6 @@ text = "found at high altitudes"
 autowrap_mode = 2
 
 [node name="MealInformationPanel" type="Panel" parent="MarginContainer/HBoxContainer/TextureRect" unique_id=1097421460]
-visible = false
 self_modulate = Color(1, 1, 1, 0)
 layout_mode = 1
 anchors_preset = -1
@@ -793,7 +790,6 @@ theme_override_colors/font_outline_color = Color(0.15299998, 0.37574998, 0.45, 1
 theme_override_fonts/font = ExtResource("4_rfbjl")
 theme_override_font_sizes/font_size = 45
 text = "Recipes"
-horizontal_alignment = 1
 autowrap_mode = 2
 
 [node name="Name" type="Label" parent="MarginContainer/HBoxContainer/TextureRect/MealInformationPanel/VBoxContainer" unique_id=930574073]
@@ -930,7 +926,6 @@ horizontal_alignment = 1
 autowrap_mode = 2
 
 [node name="Desc" type="Label" parent="MarginContainer/HBoxContainer/TextureRect/MealInformationPanel/VBoxContainer" unique_id=664793161]
-visible = false
 custom_minimum_size = Vector2(611, 0)
 layout_mode = 2
 size_flags_horizontal = 4
@@ -942,6 +937,7 @@ text = "This bird is known to bite the heads off anything that comes near"
 autowrap_mode = 2
 
 [node name="NPCInformationPanel" type="Panel" parent="MarginContainer/HBoxContainer/TextureRect" unique_id=1252552368]
+visible = false
 self_modulate = Color(1, 1, 1, 0)
 layout_mode = 1
 anchors_preset = -1
@@ -969,12 +965,11 @@ theme_override_constants/margin_top = 7
 [node name="TabType" type="Label" parent="MarginContainer/HBoxContainer/TextureRect/NPCInformationPanel/VBoxContainer/MarginContainer" unique_id=1357758144]
 custom_minimum_size = Vector2(611, 0)
 layout_mode = 2
-theme_override_colors/font_color = Color(0.6313726, 0.20784314, 0.20784314, 1)
+theme_override_colors/font_color = Color(0.9607843, 0.5568628, 0.6431373, 1)
 theme_override_colors/font_outline_color = Color(0.15299998, 0.37574998, 0.45, 1)
 theme_override_fonts/font = ExtResource("4_rfbjl")
 theme_override_font_sizes/font_size = 45
-text = "Recipes"
-horizontal_alignment = 1
+text = "NPCs"
 autowrap_mode = 2
 
 [node name="Name" type="Label" parent="MarginContainer/HBoxContainer/TextureRect/NPCInformationPanel/VBoxContainer" unique_id=660141812]

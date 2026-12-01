@@ -27,6 +27,7 @@ const NPC_SELECTABLE = preload("uid://b4wsvxec3gk83")
 
 var tab_set = 1
 var opened_amnt = 0
+var found_meal_slot : bool = false
 
 func _ready() -> void:
 	Manager.recipe_book = self
@@ -35,6 +36,7 @@ func spawn_slots():
 	#print(tab_set, "YO")
 	reset_information()
 	# if the player selects other worlds or filters spawn all even locked
+	found_meal_slot = false
 	for slot in npcs:
 		var new_slot = NPC_SELECTABLE.instantiate()
 		var slot_information = load(slot)
@@ -60,8 +62,9 @@ func spawn_slots():
 			new_slot.book_owner = self
 			new_slot.recipe = slot_information
 			meals_flow_container.add_child(new_slot)
-			if Manager.encountered_meals.has(slot):
+			if Manager.encountered_meals.has(slot) and found_meal_slot == false:
 				new_slot.become_active()
+				found_meal_slot = true
 			new_slot.display_icon()
 			#slot_information.queue_free()
 		else:

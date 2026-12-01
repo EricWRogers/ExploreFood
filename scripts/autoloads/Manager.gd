@@ -7,7 +7,7 @@ var inventory : Array
 var player
 
 var encountered_ingredients : Array = ["res://scenes/BaseIngredientFoods/mystery_meat.tscn"]
-var encountered_meals : Array = ["res://scripts/resources/RecipesNew/BeefWellington.tres"]
+var encountered_meals : Array = ["res://scripts/resources/RecipesNew/BeefWellington.tres", "res://scripts/resources/RecipesNew/GrilledCheese.tres"]
 
 var max_hotbar_slots := 6
 var player_current_hovered_slot : int
