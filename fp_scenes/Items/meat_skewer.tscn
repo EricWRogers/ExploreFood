@@ -104,3 +104,6 @@ surface_material_override/0 = SubResource("StandardMaterial3D_hd2fj")
 surface_material_override/1 = SubResource("StandardMaterial3D_ohea6")
 surface_material_override/2 = SubResource("StandardMaterial3D_07xei")
 surface_material_override/3 = SubResource("StandardMaterial3D_6laem")
+
+[node name="CollisionShape3D" parent="." index="1" unique_id=996006703]
+transform = Transform3D(1.2539684, 0, 0, 0, 2.2093012, 0, 0, 0, 1.2539684, 0, 0.33744705, 0)

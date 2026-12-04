@@ -1,6 +1,7 @@
 [gd_scene format=3 uid="uid://c8ud2v6v3d601"]
 
 [ext_resource type="PackedScene" uid="uid://s4nc7cnwdfwf" path="res://scenes/scenes_assets/kitchenAssets/kitchen_fridge.tscn" id="2_dbt60"]
+[ext_resource type="PackedScene" uid="uid://birsjwusym35j" path="res://scenes/Collectables/portal_frag.tscn" id="4_86d6i"]
 [ext_resource type="PackedScene" uid="uid://64gd2rjmrdd3" path="res://scenes/food/waffle_pad.tscn" id="4_j5ycm"]
 [ext_resource type="PackedScene" uid="uid://djqsq1nbsg0o4" path="res://scenes/levels/testScenes/Tutorial_box.tscn" id="5_j5ycm"]
 
@@ -19,3 +20,6 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5.880704, 0.42981887, -0.270
 rarity_level = 1.0
 
 [node name="TutorialBox" parent="." unique_id=1586097658 instance=ExtResource("5_j5ycm")]
+
+[node name="WaypointFrag" parent="." unique_id=1818392832 instance=ExtResource("4_86d6i")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -11.932888, 1.2389011, 13.954906)
